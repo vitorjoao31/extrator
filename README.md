@@ -1,1 +1,1 @@
-# extrator
+# extrator-de-palavras-2B
